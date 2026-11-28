@@ -1,7 +1,7 @@
 {
-  "id": "collection-2026-11-28T00:31:47.936Z",
-  "generatedAt": "2026-11-28T00:31:47.936Z",
-  "windowStart": "2026-11-26T16:00:00.000Z",
+  "id": "collection-2026-11-28T22:46:41.421Z",
+  "generatedAt": "2026-11-28T22:46:41.421Z",
+  "windowStart": "2026-11-27T16:00:00.000Z",
   "mode": "production",
   "status": "completed_with_errors",
   "itemCount": 0,
@@ -11,14 +11,14 @@
     {
       "id": "collect",
       "label": "采集",
-      "status": "failed",
-      "detail": "完成 0/4 个来源，共 0 条内容"
+      "status": "completed",
+      "detail": "完成 1/4 个来源，共 0 条内容"
     },
     {
       "id": "summarize",
       "label": "处理总结",
       "status": "failed",
-      "detail": "没有可总结的内容"
+      "detail": "板块总结重试后仍失败"
     },
     {
       "id": "quality",
@@ -39,19 +39,18 @@
       "label": "Follow Builders",
       "status": "failed",
       "itemCount": 0,
-      "error": "DeepSeek returned HTTP 402: Insufficient Balance (request_id: f2d4be96-8c85-461c-b93b-5919db951080)",
-      "startedAt": "2026-11-28T00:31:47.948Z",
-      "finishedAt": "2026-11-28T00:31:48.882Z",
+      "error": "DeepSeek returned HTTP 402: Insufficient Balance (request_id: 53be8850-f0de-4a0c-a53e-958da036c61a)",
+      "startedAt": "2026-11-28T22:46:41.437Z",
+      "finishedAt": "2026-11-28T22:46:42.287Z",
       "retryAttempts": 1
     },
     {
       "id": "technical-x",
       "label": "技术动态 X",
-      "status": "failed",
+      "status": "completed",
       "itemCount": 0,
-      "error": "DeepSeek returned HTTP 402: Insufficient Balance (request_id: 0f64440c-c13b-470b-88dd-5ce0f4ceaabe)",
-      "startedAt": "2026-11-28T00:31:48.883Z",
-      "finishedAt": "2026-11-28T00:31:49.652Z",
+      "startedAt": "2026-11-28T22:46:42.288Z",
+      "finishedAt": "2026-11-28T22:46:42.397Z",
       "retryAttempts": 1
     },
     {
@@ -60,8 +59,8 @@
       "status": "failed",
       "itemCount": 0,
       "error": "DeepSeek did not return a complete paper entry",
-      "startedAt": "2026-11-28T00:31:49.696Z",
-      "finishedAt": "2026-11-28T00:31:52.780Z",
+      "startedAt": "2026-11-28T22:46:42.397Z",
+      "finishedAt": "2026-11-28T22:46:45.318Z",
       "retryAttempts": 5
     },
     {
@@ -69,9 +68,9 @@
       "label": "GitHub Trending",
       "status": "failed",
       "itemCount": 0,
-      "error": "DeepSeek returned HTTP 402: Insufficient Balance (request_id: 8affb7e8-db26-436b-a7b4-84f1834bb375)",
-      "startedAt": "2026-11-28T00:31:52.780Z",
-      "finishedAt": "2026-11-28T00:31:54.379Z",
+      "error": "DeepSeek returned HTTP 402: Insufficient Balance (request_id: 5ba385ad-aa8e-4170-aaf3-29a446ac3147)",
+      "startedAt": "2026-11-28T22:46:45.319Z",
+      "finishedAt": "2026-11-28T22:46:48.010Z",
       "retryAttempts": 1
     }
   ],
@@ -3491,11 +3490,7 @@
   "errors": [
     {
       "source": "follow-builders",
-      "message": "DeepSeek returned HTTP 402: Insufficient Balance (request_id: f2d4be96-8c85-461c-b93b-5919db951080)"
-    },
-    {
-      "source": "technical-x",
-      "message": "DeepSeek returned HTTP 402: Insufficient Balance (request_id: 0f64440c-c13b-470b-88dd-5ce0f4ceaabe)"
+      "message": "DeepSeek returned HTTP 402: Insufficient Balance (request_id: 53be8850-f0de-4a0c-a53e-958da036c61a)"
     },
     {
       "source": "papers",
@@ -3503,9 +3498,13 @@
     },
     {
       "source": "github",
-      "message": "DeepSeek returned HTTP 402: Insufficient Balance (request_id: 8affb7e8-db26-436b-a7b4-84f1834bb375)"
+      "message": "DeepSeek returned HTTP 402: Insufficient Balance (request_id: 5ba385ad-aa8e-4170-aaf3-29a446ac3147)"
+    },
+    {
+      "source": "summary",
+      "message": "Failed after API retries and one workflow retry"
     }
   ],
-  "finishedAt": "2026-11-28T00:32:26.940Z",
+  "finishedAt": "2026-11-28T22:47:27.341Z",
   "items": []
 }
