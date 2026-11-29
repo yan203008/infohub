@@ -26,11 +26,9 @@ InfoHub 是一个手机优先的 AI 日报、编辑精选与私人阅读 PWA。
 ### 日报
 
 ```text
-GitHub Actions 每日启动
-→ 采集 Follow Builders + 技术动态 X + Hugging Face 论文 + GitHub Trending
-→ DeepSeek V4 Flash（非思考模式）中文整理与板块总结
-→ 质量检查
-→ 更新公开 JSON、月度归档并发布 GitHub Pages
+Dot 每日采集公开来源并用中文整理
+→ 写入 content/daily/YYYY-MM-DD.json
+→ GitHub Actions 校验、生成公开 JSON 与月度归档并发布 GitHub Pages
 ```
 
 ### 精选
@@ -57,16 +55,9 @@ GitHub Actions 每日启动
 
 ## 必需密钥
 
-### GitHub Actions
+### 日报
 
-- `MOONSHOT_API_KEY`：暂时沿用旧 Secret 名称，但其中保存的是 **DeepSeek API Key**。日报程序只把它作为迁移兼容入口，不再调用 Kimi。
-
-### 本地环境
-
-- `DEEPSEEK_API_KEY`：DeepSeek 开放平台生成的 Key。
-- `DEEPSEEK_BASE_URL=https://api.deepseek.com`
-- `DEEPSEEK_MODEL=deepseek-v4-flash`
-- `DEEPSEEK_EDITOR_MODEL=deepseek-v4-flash`
+正式发布不使用 DeepSeek、Kimi 或其他模型 API 密钥。Dot 发布时只追加当日的公开数据文件；原有精选、收藏与私人阅读数据不受影响。旧采集脚本仅留作历史参考，不由定时任务调用。
 
 ### Cloudflare Worker
 
@@ -93,20 +84,19 @@ npm run build:pages
 npm test
 ```
 
-日报采集：
+日报校验：
 
 ```bash
-npm run collect:dry
-npm run collect
-npm run collect:reliable
-# 补跑指定日期（使用当日定时任务的时间窗口，并保留自动重试）
-npm run collect:reliable -- --date=2026-09-06
+npm run test:daily
+npm run build:pages
 ```
+
+日报数据格式、来源和失败处理见 [日报维护说明](docs/agent-daily.md)。
 
 ## 数据与备份
 
 - 公开日报和精选：进入 Git 仓库，可用 Git 历史恢复。
-- 日报归档：每日任务将内容按月写入 `public/archive/daily/YYYY-MM.json`。
+- 日报归档：构建时合并历史数据与新增日报，在站点的 `archive/daily/YYYY-MM.json` 按月保留。
 - 私人收藏和笔记：用户在“我的 → 私人数据备份”导出 JSON，并可恢复。
 - 当前不使用业务数据库，避免为轻量产品增加运维成本。
 

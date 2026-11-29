@@ -9,7 +9,7 @@
     "dev": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext dev",
     "dev:phone": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext dev --hostname 0.0.0.0",
     "build": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext build",
-    "build:pages": "vite build --config vite.static.config.ts",
+    "build:pages": "vite build --config vite.static.config.ts && node scripts/assemble-agent-digests.mjs",
     "start": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext start",
     "test": "npm run build && node --test tests/rendered-html.test.mjs",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern dist-pages --ignore-pattern .next",
@@ -21,7 +21,8 @@
     "collect:dry": "node --env-file-if-exists=.env.local scripts/collect.mjs --dry-run",
     "snapshot": "node scripts/build-snapshot.mjs",
     "archive:daily": "node scripts/archive-daily-content.mjs",
-    "migrate:curated": "node scripts/migrate-legacy-curated.mjs"
+    "migrate:curated": "node scripts/migrate-legacy-curated.mjs",
+    "test:daily": "node --test tests/agent-digests.test.mjs && node scripts/assemble-agent-digests.mjs --check"
   },
   "dependencies": {
     "drizzle-orm": "0.45.2",

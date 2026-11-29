@@ -1,0 +1,324 @@
+{
+  "date": "2026-11-27",
+  "mode": "backfill",
+  "checkedAt": "2026-11-29T02:43:24Z",
+  "sources": {
+    "follow-builders": {
+      "status": "ok",
+      "note": "来自 Follow Builders 历史公开快照，按原帖北京日期归档。"
+    },
+    "technical-x": {
+      "status": "partial",
+      "note": "只有公开滚动榜单中仍可核验的条目，不代表当日完整榜单。"
+    },
+    "papers": {
+      "status": "ok",
+      "note": "使用 Hugging Face 对应日期的日榜，保留论文原始发布日期。"
+    },
+    "github": {
+      "status": "ok",
+      "note": "历史排名与 Stars 来自 GitStock 保存的 GitHub 榜单快照，按观察时间归档。"
+    }
+  },
+  "items": [
+    {
+      "sourceKey": "follow-builders",
+      "title": "Sam Altman 的 X 动态",
+      "summary": "Follow Builders 收录的 Sam Altman 帖子。下方为原帖节选。",
+      "sourceLabel": "Sam Altman · Follow Builders",
+      "sourceUrl": "https://x.com/sama/status/2125983591389974980",
+      "publishedAt": "2026-11-26T16:02:41.000Z",
+      "tags": [
+        "X",
+        "AI Builders"
+      ],
+      "paragraphs": [
+        "原帖节选：I am thankful for a lot of things in life, but my family is the best thing that has…"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "title": "Aaron Levie 的 X 动态",
+      "summary": "Follow Builders 收录的 Aaron Levie 帖子。下方为原帖节选。",
+      "sourceLabel": "Aaron Levie · Follow Builders",
+      "sourceUrl": "https://x.com/levie/status/2125983542475894821",
+      "publishedAt": "2026-11-26T16:02:30.000Z",
+      "tags": [
+        "X",
+        "AI Builders"
+      ],
+      "paragraphs": [
+        "原帖节选：Huge opportunity right now to build new services firms from the ground up, or transform existing ones, wi…"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "title": "Guillermo Rauch 的 X 动态",
+      "summary": "Follow Builders 收录的 Guillermo Rauch 帖子。下方为原帖节选。",
+      "sourceLabel": "Guillermo Rauch · Follow Builders",
+      "sourceUrl": "https://x.com/rauchg/status/2126037393241424065",
+      "publishedAt": "2026-11-26T19:36:29.000Z",
+      "tags": [
+        "X",
+        "AI Builders"
+      ],
+      "paragraphs": [
+        "原帖节选：I'm thankful for all the optimists. Americans are a profoundly optimistic bunch, and I think it's one of …"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "title": "Nikunj Kothari 的 X 动态",
+      "summary": "Follow Builders 收录的 Nikunj Kothari 帖子。下方为原帖节选。",
+      "sourceLabel": "Nikunj Kothari · Follow Builders",
+      "sourceUrl": "https://x.com/nikunj/status/2126326428522442812",
+      "publishedAt": "2026-11-27T14:45:00.000Z",
+      "tags": [
+        "X",
+        "AI Builders"
+      ],
+      "paragraphs": [
+        "原帖节选：The greatest tragedy right now in Silicon Valley that NO one wants to talk about is how some startups…"
+      ]
+    },
+    {
+      "sourceKey": "technical-x",
+      "title": "A Warning About AI to My Loved Ones",
+      "summary": "Nikola Jurkovic 的 X 长文，收录于技术动态热榜。以下只展示公开预览。",
+      "sourceLabel": "Nikola Jurkovic · 技术动态 X 热榜",
+      "sourceUrl": "https://x.com/nikolaj2030/status/2125996744718565514",
+      "publishedAt": "2026-11-26T16:54:57.000Z",
+      "tags": [
+        "security",
+        "opinion",
+        "future-of-work",
+        "automation"
+      ],
+      "paragraphs": [
+        "公开预览节选：To my dear friends and family, This is not my first attempt to write this letter. I have been…"
+      ]
+    },
+    {
+      "sourceKey": "technical-x",
+      "title": "Distilling Kimi-K3.1-Pro into Qwen3.8-27B: Teaching a model a new language",
+      "summary": "Together AI 的 X 长文，收录于技术动态热榜。以下只展示公开预览。",
+      "sourceLabel": "Together AI · 技术动态 X 热榜",
+      "sourceUrl": "https://x.com/togethercompute/status/2126025460416921661",
+      "publishedAt": "2026-11-26T18:49:04.000Z",
+      "tags": [
+        "fine-tuning",
+        "advanced",
+        "review",
+        "model-releases"
+      ],
+      "paragraphs": [
+        "公开预览节选：While running some experiments we found out that Qwen3.8-27B, one of the most popular small language mode…"
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "title": "让长上下文训练更稳定的 Gated DeltaNet-2",
+      "summary": "作者追踪了模型状态不稳定的来源，并提出调整状态擦除机制，避免状态在长序列中不断放大。",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceUrl": "https://huggingface.co/papers/2611.34051",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "tags": [
+        "AI 研究",
+        "热门论文"
+      ],
+      "paragraphs": [
+        "它关注的是长上下文训练为何会失控，并非简单扩大模型可以一次读入的文本。"
+      ],
+      "externalLinks": [
+        {
+          "label": "查看 arXiv 原文",
+          "url": "https://arxiv.org/abs/2611.34051"
+        }
+      ],
+      "facts": [
+        {
+          "label": "作者",
+          "value": "Xichong Zhang、Xixuan Hao、Zhichen Liu 等"
+        }
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "title": "OS-Omni：电脑操作助手能跨平台做完复杂任务吗？",
+      "summary": "这套基准用六类系统测试长流程操作。作者报告，现有助手还不能稳定跨平台完成任务，在 iOS 和 macOS 上尤其有差距。",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceUrl": "https://huggingface.co/papers/2611.34232",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "tags": [
+        "AI 研究",
+        "热门论文"
+      ],
+      "paragraphs": [
+        "它测的不只是点对一个按钮，而是能否在不同设备与平台上完成一整套工作。"
+      ],
+      "externalLinks": [
+        {
+          "label": "查看 arXiv 原文",
+          "url": "https://arxiv.org/abs/2611.34232"
+        }
+      ],
+      "facts": [
+        {
+          "label": "作者",
+          "value": "Hui Shen、Yunta Hsieh、Jianing Ma 等"
+        }
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "title": "让编程助手用代码做视觉推理",
+      "summary": "论文把视觉推理任务分别交给视频模型和编程助手，对两种方法采用一致的任务与评估标准。",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceUrl": "https://huggingface.co/papers/2611.34813",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "tags": [
+        "AI 研究",
+        "热门论文"
+      ],
+      "paragraphs": [
+        "这项对比关心的是：看起来像在做事的视频，是否真的完成了题目规定的步骤。"
+      ],
+      "externalLinks": [
+        {
+          "label": "查看 arXiv 原文",
+          "url": "https://arxiv.org/abs/2611.34813"
+        }
+      ],
+      "facts": [
+        {
+          "label": "作者",
+          "value": "Dezhi Luo、Fengyuan Yu、Haotian Zhang 等"
+        }
+      ]
+    },
+    {
+      "sourceKey": "github",
+      "title": "obra/superpowers",
+      "summary": "公开历史榜单快照第 2 名，快照记录该期新增 853 Stars。",
+      "sourceLabel": "GitStock · GitHub Trending 历史快照",
+      "sourceUrl": "https://github.com/obra/superpowers",
+      "publishedAt": "2026-11-26T23:00:00Z",
+      "tags": [
+        "GitHub",
+        "开源"
+      ],
+      "paragraphs": [
+        "快照时间为北京时间 11/27 07:00。仓库简介节选：An agentic skills framework & software development methodology that works."
+      ],
+      "externalLinks": [
+        {
+          "label": "榜单快照（UTC 2026-11-26）",
+          "url": "https://gitstock.org/api/v1/github/trending?period=daily&date=2026-11-26"
+        }
+      ],
+      "facts": [
+        {
+          "label": "主要语言",
+          "value": "Shell"
+        },
+        {
+          "label": "榜单记录的新增 Stars",
+          "value": "+853"
+        }
+      ]
+    },
+    {
+      "sourceKey": "github",
+      "title": "HKUDS/CLI-Anything",
+      "summary": "公开历史榜单快照第 3 名，快照记录该期新增 744 Stars。",
+      "sourceLabel": "GitStock · GitHub Trending 历史快照",
+      "sourceUrl": "https://github.com/HKUDS/CLI-Anything",
+      "publishedAt": "2026-11-26T23:00:00Z",
+      "tags": [
+        "GitHub",
+        "开源"
+      ],
+      "paragraphs": [
+        "快照时间为北京时间 11/27 07:00。仓库简介节选：\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:"
+      ],
+      "externalLinks": [
+        {
+          "label": "榜单快照（UTC 2026-11-26）",
+          "url": "https://gitstock.org/api/v1/github/trending?period=daily&date=2026-11-26"
+        }
+      ],
+      "facts": [
+        {
+          "label": "主要语言",
+          "value": "Python"
+        },
+        {
+          "label": "榜单记录的新增 Stars",
+          "value": "+744"
+        }
+      ]
+    },
+    {
+      "sourceKey": "github",
+      "title": "jingyaogong/minimind",
+      "summary": "公开历史榜单快照第 4 名，快照记录该期新增 701 Stars。",
+      "sourceLabel": "GitStock · GitHub Trending 历史快照",
+      "sourceUrl": "https://github.com/jingyaogong/minimind",
+      "publishedAt": "2026-11-26T23:00:00Z",
+      "tags": [
+        "GitHub",
+        "开源"
+      ],
+      "paragraphs": [
+        "快照时间为北京时间 11/27 07:00。仓库简介节选：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+      ],
+      "externalLinks": [
+        {
+          "label": "榜单快照（UTC 2026-11-26）",
+          "url": "https://gitstock.org/api/v1/github/trending?period=daily&date=2026-11-26"
+        }
+      ],
+      "facts": [
+        {
+          "label": "主要语言",
+          "value": "Python"
+        },
+        {
+          "label": "榜单记录的新增 Stars",
+          "value": "+701"
+        }
+      ]
+    },
+    {
+      "sourceKey": "github",
+      "title": "cursor/plugins",
+      "summary": "公开历史榜单快照第 5 名，快照记录该期新增 268 Stars。",
+      "sourceLabel": "GitStock · GitHub Trending 历史快照",
+      "sourceUrl": "https://github.com/cursor/plugins",
+      "publishedAt": "2026-11-26T23:00:00Z",
+      "tags": [
+        "GitHub",
+        "开源"
+      ],
+      "paragraphs": [
+        "快照时间为北京时间 11/27 07:00。仓库简介节选：Cursor plugin specification and official plugins"
+      ],
+      "externalLinks": [
+        {
+          "label": "榜单快照（UTC 2026-11-26）",
+          "url": "https://gitstock.org/api/v1/github/trending?period=daily&date=2026-11-26"
+        }
+      ],
+      "facts": [
+        {
+          "label": "主要语言",
+          "value": "TypeScript"
+        },
+        {
+          "label": "榜单记录的新增 Stars",
+          "value": "+268"
+        }
+      ]
+    }
+  ]
+}
