@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-01",
+  "mode": "daily",
+  "checkedAt": "2026-12-01T01:45:49Z",
+  "sources": {
+    "follow-builders": {
+      "status": "partial",
+      "note": "公开快照截至北京时间 11 月 30 日 14:40，尚未覆盖 12 月 1 日。已用该快照补充 11 月 30 日的原帖。"
+    },
+    "technical-x": {
+      "status": "empty",
+      "note": "技术动态 X 三日滚动榜本次成功返回空列表。"
+    },
+    "papers": {
+      "status": "unavailable",
+      "note": "本次查询时 Hugging Face 尚未开放 12 月 1 日日期榜；11 月 30 日榜可读取，榜中论文的原始发表日期更早，本次不把上榜日期当作首发。"
+    },
+    "github": {
+      "status": "ok",
+      "note": "北京时间 12 月 1 日 09:45 观察 GitHub 公开日榜，选入尚未收录的项目。上榜不等于发布新版本。"
+    }
+  },
+  "items": [
+    {
+      "sourceKey": "github",
+      "title": "AFFiNE：把文档、白板和表格放进同一个工作区",
+      "summary": "可在同一工作区写文档、画图和整理表格的本地优先开源工具。",
+      "sourceLabel": "GitHub Trending",
+      "sourceUrl": "https://github.com/toeverything/AFFiNE",
+      "publishedAt": "2026-12-01T01:45:49Z",
+      "tags": [
+        "GitHub",
+        "知识管理",
+        "白板"
+      ],
+      "paragraphs": [
+        "项目把线性文档、自由画布和表格结合起来。比如，可以先用白板整理素材之间的关系，再在同一个工作区写成文档。",
+        "这里记录的是日榜观察，不是新版本公告。"
+      ],
+      "externalLinks": [
+        {
+          "label": "GitHub Trending 日榜（滚动）",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ]
+    },
+    {
+      "sourceKey": "github",
+      "title": "App Store Compliance Playbook：提交应用前先做一次自查",
+      "summary": "一个面向 iOS 与 Android 的第三方上架检查清单，区分能自动扫描的问题和需要人工核对的项目。",
+      "sourceLabel": "GitHub Trending",
+      "sourceUrl": "https://github.com/mjmirza/app-store-compliance",
+      "publishedAt": "2026-12-01T01:45:49Z",
+      "tags": [
+        "GitHub",
+        "独立开发",
+        "上架"
+      ],
+      "paragraphs": [
+        "项目把常见审核问题整理成提交前的检查项，也提供扫描工具。适合在应用开发完成后先找遗漏，再回到应用商店官方指引逐项确认。",
+        "这不是平台官方工具；扫描通过不代表审核通过。"
+      ],
+      "externalLinks": [
+        {
+          "label": "GitHub Trending 日榜（滚动）",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ]
+    }
+  ]
+}
