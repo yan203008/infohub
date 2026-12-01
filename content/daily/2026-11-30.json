@@ -1,19 +1,19 @@
 {
   "date": "2026-11-30",
   "mode": "daily",
-  "checkedAt": "2026-11-30T01:14:26Z",
+  "checkedAt": "2026-12-01T01:45:49Z",
   "sources": {
     "follow-builders": {
       "status": "partial",
-      "note": "公开快照截至北京时间 11 月 29 日 14:28，尚未覆盖 11 月 30 日。"
+      "note": "补查到北京时间 11 月 30 日 14:40 生成的公开快照，新增两条可核验原帖；快照不覆盖当天晚间。"
     },
     "technical-x": {
       "status": "empty",
       "note": "技术动态 X 三日滚动榜本次返回空列表，没有可新增的条目。"
     },
     "papers": {
-      "status": "unavailable",
-      "note": "Hugging Face 暂未开放 11 月 30 日的日期查询；已检查 11 月 29 日榜，返回空列表。"
+      "status": "empty",
+      "note": "本次复查已能读取 11 月 30 日榜。可见条目的原始发表日期均早于 11 月 30 日，按原发日归档规则没有新增该日论文。"
     },
     "github": {
       "status": "ok",
@@ -85,6 +85,51 @@
         {
           "label": "GitHub Trending 日榜（滚动）",
           "url": "https://github.com/trending?since=daily"
+        }
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "title": "长期运行的 Agent，难在接进真实流程",
+      "summary": "Aaron Levie 认为，持续运行的 Agent 不能只靠模型升级，还得针对每个场景设计接入、评测和人工介入。",
+      "sourceLabel": "Follow Builders · Aaron Levie",
+      "sourceUrl": "https://x.com/levie/status/2127123010494865813",
+      "publishedAt": "2026-11-29T19:30:20Z",
+      "tags": [
+        "Agent",
+        "评测",
+        "工作流"
+      ],
+      "paragraphs": [
+        "他以信贷和保险理赔举例：哪些步骤交给模型，哪些由明确规则执行，哪里必须由人决定，都需要单独设计。",
+        "这是一位从业者对落地难点的判断，不是对某个工具效果的实测。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Follow Builders 公开快照",
+          "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json"
+        }
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "title": "哪些文章想自己读，哪些可以交给 AI？",
+      "summary": "Peter Yang 会把纯资讯和技巧交给 Agent 整理，却更愿意自己读有个人经历和真实感受的文章。",
+      "sourceLabel": "Follow Builders · Peter Yang",
+      "sourceUrl": "https://x.com/petergyang/status/2127235086038995064",
+      "publishedAt": "2026-11-30T02:55:41Z",
+      "tags": [
+        "AI",
+        "写作",
+        "内容创作"
+      ],
+      "paragraphs": [
+        "他还观察到，自己偶尔写的个人随笔更容易收到邮件回复。这是他对自己读者的观察，不能用来推断其他作者或平台的数据。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Follow Builders 公开快照",
+          "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json"
         }
       ]
     }
