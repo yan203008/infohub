@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-02",
+  "mode": "daily",
+  "checkedAt": "2026-12-02T01:25:45Z",
+  "sources": {
+    "follow-builders": {
+      "status": "partial",
+      "note": "公开快照截至北京时间 12 月 1 日 14:40，尚未覆盖 12 月 2 日；已按原帖时间补入 12 月 1 日的可核实内容。"
+    },
+    "technical-x": {
+      "status": "empty",
+      "note": "技术动态 X 三日滚动榜成功返回空列表。"
+    },
+    "papers": {
+      "status": "unavailable",
+      "note": "查询时 Hugging Face 尚未开放 12 月 2 日日期榜；12 月 1 日榜可读取，其中论文的原始发表时间更早，不将上榜时间写成首发时间。"
+    },
+    "github": {
+      "status": "ok",
+      "note": "北京时间 12 月 2 日 09:25 观察公开日榜并与历史去重；上榜不等于发布新版本。"
+    }
+  },
+  "items": [
+    {
+      "sourceKey": "github",
+      "title": "OpenSRE：从日志和部署记录入手排查 CI/CD 故障",
+      "summary": "面向持续集成和部署的开源排障 Agent，可结合失败日志、提交与部署记录整理故障线索。",
+      "sourceLabel": "GitHub Trending",
+      "sourceUrl": "https://github.com/Tracer-Cloud/opensre",
+      "publishedAt": "2026-12-02T01:25:28Z",
+      "tags": [
+        "GitHub",
+        "CI/CD",
+        "可观测性"
+      ],
+      "paragraphs": [
+        "当构建、测试或部署失败时，工具可关联不同系统里的日志、指标和最近变更，给出附证据的排查判断。它适合辅助读日志、缩小排查范围，不代表每次都能找准根因。"
+      ],
+      "externalLinks": [
+        {
+          "label": "GitHub Trending 日榜（滚动）",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ]
+    }
+  ]
+}
