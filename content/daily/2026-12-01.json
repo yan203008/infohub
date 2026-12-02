@@ -1,19 +1,19 @@
 {
   "date": "2026-12-01",
   "mode": "daily",
-  "checkedAt": "2026-12-01T01:45:49Z",
+  "checkedAt": "2026-12-02T01:25:45Z",
   "sources": {
     "follow-builders": {
       "status": "partial",
-      "note": "公开快照截至北京时间 11 月 30 日 14:40，尚未覆盖 12 月 1 日。已用该快照补充 11 月 30 日的原帖。"
+      "note": "使用北京时间 12 月 1 日 14:40 生成的 Follow Builders 公开快照补充当天原帖；未覆盖当天后半段。"
     },
     "technical-x": {
       "status": "empty",
       "note": "技术动态 X 三日滚动榜本次成功返回空列表。"
     },
     "papers": {
-      "status": "unavailable",
-      "note": "本次查询时 Hugging Face 尚未开放 12 月 1 日日期榜；11 月 30 日榜可读取，榜中论文的原始发表日期更早，本次不把上榜日期当作首发。"
+      "status": "empty",
+      "note": "12 月 1 日日期榜已开放。核对榜中论文的原始发表时间，未找到北京时间 12 月 1 日首发的条目；不把提交到榜单的日期当成论文首发。"
     },
     "github": {
       "status": "ok",
@@ -65,6 +65,44 @@
           "label": "GitHub Trending 日榜（滚动）",
           "url": "https://github.com/trending?since=daily"
         }
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "title": "Claude 为 Team 和 Enterprise 试开放并行任务",
+      "summary": "Anthropic 在公开账号介绍了 Projects 测试版：把一项大任务拆成多个并行处理的线程。",
+      "sourceLabel": "Follow Builders · Claude",
+      "sourceUrl": "https://x.com/claudeai/status/2127510153205608636",
+      "publishedAt": "2026-11-30T21:08:42.000Z",
+      "tags": [
+        "Claude",
+        "Agent",
+        "协作"
+      ],
+      "paragraphs": [
+        "官方举的例子包括准备招标答复和代码迁移。管理员决定是否为组织开启测试版，并非所有个人账户都默认可用。"
+      ],
+      "externalLinks": [
+        {
+          "label": "官方补充：管理员控制开关",
+          "url": "https://x.com/claudeai/status/2127510156435169708"
+        }
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "title": "Dan Shipper 用同一本书测试模型怎样搭建 3D 世界",
+      "summary": "他把长篇书籍交给模型，要求把故事做成一个可探索的 3D 世界，并用可视化比较 Claude 和 GPT 的时间分配。",
+      "sourceLabel": "Follow Builders · Dan Shipper",
+      "sourceUrl": "https://x.com/danshipper/status/2127563872374796323",
+      "publishedAt": "2026-12-01T00:42:10.000Z",
+      "tags": [
+        "模型评测",
+        "3D",
+        "生成式 AI"
+      ],
+      "paragraphs": [
+        "这个例子把「读懂一本书」变成了一个能看见产物的任务：模型既要取舍原作信息，也要决定怎么呈现。原帖展示的是一次测试的过程对照，不是通用模型排名。"
       ]
     }
   ]
