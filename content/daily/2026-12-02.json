@@ -1,19 +1,19 @@
 {
   "date": "2026-12-02",
   "mode": "daily",
-  "checkedAt": "2026-12-02T01:25:45Z",
+  "checkedAt": "2026-12-03T01:18:48Z",
   "sources": {
     "follow-builders": {
       "status": "partial",
-      "note": "公开快照截至北京时间 12 月 1 日 14:40，尚未覆盖 12 月 2 日；已按原帖时间补入 12 月 1 日的可核实内容。"
+      "note": "公开快照截至北京时间 12 月 2 日 14:39；已按原帖时间补入当天两条，未覆盖当日余下时段。"
     },
     "technical-x": {
       "status": "empty",
       "note": "技术动态 X 三日滚动榜成功返回空列表。"
     },
     "papers": {
-      "status": "unavailable",
-      "note": "查询时 Hugging Face 尚未开放 12 月 2 日日期榜；12 月 1 日榜可读取，其中论文的原始发表时间更早，不将上榜时间写成首发时间。"
+      "status": "empty",
+      "note": "12 月 2 日日期榜可读取；榜内论文原始发表日期均早于北京时间 12 月 2 日，不将上榜时间当作发表时间。"
     },
     "github": {
       "status": "ok",
@@ -41,6 +41,36 @@
           "label": "GitHub Trending 日榜（滚动）",
           "url": "https://github.com/trending?since=daily"
         }
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "title": "Swyx 梳理 AI 应用卡顿：别让后台请求抢前台资源",
+      "summary": "从打开弹窗到生成内容，Swyx 列举八类拖慢网页应用的常见模式。",
+      "sourceLabel": "Follow Builders · X",
+      "sourceUrl": "https://x.com/swyx/status/2127886875285463080",
+      "publishedAt": "2026-12-01T22:05:39.000Z",
+      "tags": [
+        "前端性能",
+        "AI 应用"
+      ],
+      "paragraphs": [
+        "他举的例子包括打开小弹窗才临时加载代码、页面刚启动就同时发出多笔请求，以及后台轮询反复读取整张列表。可优先检查用户正在等的那一步：限制后台任务并发、只轮询活跃任务，并在长任务中尽早展示部分结果。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "title": "给编码 Agent 写 AGENTS.md，也可以先讲产品原则",
+      "summary": "Anthropic 的 Thariq 分享他在 AGENTS.md 中记录产品理念的做法，目的是让 Agent 遇到取舍时理解目标。",
+      "sourceLabel": "Follow Builders · X",
+      "sourceUrl": "https://x.com/trq212/status/2127804892097994848",
+      "publishedAt": "2026-12-01T16:39:53.000Z",
+      "tags": [
+        "编码 Agent",
+        "产品设计"
+      ],
+      "paragraphs": [
+        "与其把每项设计都写成细碎的指令，他会留下构建这个产品的原因和核心想法，供 Agent 在需要代做设计决策时参考。这是他的个人工作方式，并不是说具体的工程约束可以省略。"
       ]
     }
   ]
