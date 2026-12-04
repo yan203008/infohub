@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "mode": "daily",
-  "checkedAt": "2026-12-03T01:18:48Z",
+  "checkedAt": "2026-12-04T01:06:18Z",
   "sources": {
     "follow-builders": {
       "status": "partial",
@@ -12,8 +12,8 @@
       "note": "技术动态 X 三日滚动榜成功返回空列表。"
     },
     "papers": {
-      "status": "empty",
-      "note": "12 月 2 日日期榜可读取；榜内论文原始发表日期均早于北京时间 12 月 2 日，不将上榜时间当作发表时间。"
+      "status": "ok",
+      "note": "补查 Hugging Face 12 月 3 日榜；按 arXiv v1 提交时间补录一篇属北京时间 12 月 2 日的论文。"
     },
     "github": {
       "status": "ok",
@@ -71,6 +71,27 @@
       ],
       "paragraphs": [
         "与其把每项设计都写成细碎的指令，他会留下构建这个产品的原因和核心想法，供 Agent 在需要代做设计决策时参考。这是他的个人工作方式，并不是说具体的工程约束可以省略。"
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "title": "FantasticML：让领域专家复核 AI 的研究成果",
+      "summary": "这套基准用 48 道机器学习研究任务，测试 Agent 能否在可复现的基线上做出改进。",
+      "sourceLabel": "Hugging Face Daily Papers · arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.03329",
+      "publishedAt": "2026-12-02T07:38:38Z",
+      "tags": [
+        "Agent 评测",
+        "机器学习"
+      ],
+      "paragraphs": [
+        "每项任务由领域专家参与制定，并复现现有方法作为对照。作者报告，模型在许多任务上改善了分数，但专家复核发现不少改进是已有技术的重新组合；跑出更高分不等于解释了原方法为何失效。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 论文条目",
+          "url": "https://huggingface.co/papers/2612.03329"
+        }
       ]
     }
   ]

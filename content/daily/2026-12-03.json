@@ -1,24 +1,112 @@
 {
   "date": "2026-12-03",
   "mode": "daily",
-  "checkedAt": "2026-12-03T01:18:48Z",
+  "checkedAt": "2026-12-04T01:06:18Z",
   "sources": {
     "follow-builders": {
       "status": "partial",
-      "note": "公开快照截至北京时间 12 月 2 日 14:39，尚未覆盖 12 月 3 日。"
+      "note": "公开快照截至北京时间 12 月 3 日 14:41；已按原帖时间补入当天条目，未覆盖其后时段。"
     },
     "technical-x": {
       "status": "empty",
       "note": "技术动态 X 三日滚动榜成功返回空列表。"
     },
     "papers": {
-      "status": "unavailable",
-      "note": "查询时 Hugging Face 尚未开放 12 月 3 日日期榜；12 月 2 日榜未见当日原始发表的论文。"
+      "status": "ok",
+      "note": "补查 Hugging Face 12 月 3 日榜并用 arXiv v1 时间确认归日。榜单日期不等同于论文提交日期。"
     },
     "github": {
       "status": "empty",
       "note": "北京时间 12 月 3 日 09:18 观察公开日榜；与已发布内容去重后，无可新增的相关条目。"
     }
   },
-  "items": []
+  "items": [
+    {
+      "sourceKey": "follow-builders",
+      "title": "Gemini 扩大后台任务功能的覆盖地区",
+      "summary": "Google 的 Josh Woodward 宣布向更多国家和地区开放 Gemini 后台任务。",
+      "sourceLabel": "Follow Builders · X",
+      "sourceUrl": "https://x.com/joshwoodward/status/2128229982975689048",
+      "publishedAt": "2026-12-02T20:49:03Z",
+      "tags": [
+        "Gemini",
+        "AI 助手"
+      ],
+      "paragraphs": [
+        "用户可以把一些任务交给 Gemini 在后台处理，而不必一直停留在问答窗口等回复。具体能否使用和支持哪些任务，仍以所在地和账号界面为准。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "title": "模型变强以后，Codex 的哪些功能可以删？",
+      "summary": "Dan Shipper 与 Codex 应用的开发者 Andrew Ambrosino 讨论了模型更新如何改变产品设计。",
+      "sourceLabel": "Follow Builders · X",
+      "sourceUrl": "https://x.com/danshipper/status/2128176755274113260",
+      "publishedAt": "2026-12-02T17:17:32Z",
+      "tags": [
+        "Codex",
+        "产品设计"
+      ],
+      "paragraphs": [
+        "他们用计划模式等功能讨论一个取舍：模型暂时做不好的事，产品可以先帮它补上；等模型能力追上来，团队应回头检查这些额外步骤是否还必要。访谈也谈到如何减少界面选项，缩短用户完成同一操作的路径。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "title": "Claude 增加通过 AWS 在客户数据中心运行的选项",
+      "summary": "Anthropic 公布与 AWS AI Factories 合作的本地部署路径。",
+      "sourceLabel": "Follow Builders · X",
+      "sourceUrl": "https://x.com/claudeai/status/2128280613883162826",
+      "publishedAt": "2026-12-03T00:10:14Z",
+      "tags": [
+        "Claude",
+        "企业 AI"
+      ],
+      "paragraphs": [
+        "按官方公告，在支持的地区，组织可选择让 Claude 在自己的数据中心运行，提示词与输出留在该数据中心，基础设施由 AWS 搭建和运营。可用模型和地区会有差异。"
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "title": "多个 Agent 各自通过检查，合起来还会犯错吗？",
+      "summary": "论文测试并行子任务在交接、合并时能否遵守跨任务限制。",
+      "sourceLabel": "Hugging Face Daily Papers · arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.04274",
+      "publishedAt": "2026-12-02T18:13:56Z",
+      "tags": [
+        "多 Agent",
+        "Agent 评测"
+      ],
+      "paragraphs": [
+        "作者举例：用户能接受交付推迟或更改包装，但不能两项同时发生。两个子任务单独看都可以，合并后却可能违规。在作者测试的任务上，结构化交接或在合并时重读要求没有带来跨任务集的一致收益；让单个 Agent 看完整请求是测试中成本最低的对照方案。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 论文条目",
+          "url": "https://huggingface.co/papers/2612.04274"
+        }
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "title": "PaddleOCR-VL 1.8 针对手机拍摄和变形文档改进识别",
+      "summary": "新版保留两阶段架构，重点处理变形页面的版面判断和少见文本。",
+      "sourceLabel": "Hugging Face Daily Papers · arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.04209",
+      "publishedAt": "2026-12-02T17:32:17Z",
+      "tags": [
+        "OCR",
+        "文档解析"
+      ],
+      "paragraphs": [
+        "版面模型先定位不规则的文字区域、估计页面形状，再判断阅读顺序。识别数据也增加了复杂表格、公式、罕见字和少数民族文字。论文给出了多套测评结果，实际效果还要看照片质量与文档类型。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 论文条目",
+          "url": "https://huggingface.co/papers/2612.04209"
+        }
+      ]
+    }
+  ]
 }
