@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-05",
+  "mode": "daily",
+  "checkedAt": "2026-12-05T01:19:58Z",
+  "sources": {
+    "follow-builders": {
+      "status": "partial",
+      "note": "公开快照截至北京时间 12 月 4 日 14:29，尚未覆盖 12 月 5 日。"
+    },
+    "technical-x": {
+      "status": "empty",
+      "note": "技术动态 X 三日滚动榜成功返回空列表。"
+    },
+    "papers": {
+      "status": "unavailable",
+      "note": "查询时 Hugging Face 尚未开放 12 月 5 日日期榜。已按论文原始时间补录可核实的 12 月 4 日条目。"
+    },
+    "github": {
+      "status": "ok",
+      "note": "北京时间 12 月 5 日 09:19 观察公开日榜并与历史去重；上榜不等于发布。"
+    }
+  },
+  "items": [
+    {
+      "sourceKey": "github",
+      "sourceLabel": "GitHub Trending",
+      "sourceUrl": "https://github.com/thesysdev/openui",
+      "publishedAt": "2026-12-05T01:19:22Z",
+      "title": "OpenUI：把模型输出流式渲染成界面",
+      "summary": "开源框架把模型返回的结构接到前端组件上，从而生成可交互界面。",
+      "tags": [
+        "生成式 UI",
+        "前端"
+      ],
+      "paragraphs": [
+        "项目提供 React、Vue、Svelte、Angular 的运行时，即使模型仍在输出，前端也能逐步渲染支持的组件。适合看表单、数据卡片等组件怎样接入对话。"
+      ],
+      "externalLinks": [
+        {
+          "label": "GitHub Trending 日榜（滚动）",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ]
+    },
+    {
+      "sourceKey": "github",
+      "sourceLabel": "GitHub Trending",
+      "sourceUrl": "https://github.com/andrewyng/openworker",
+      "publishedAt": "2026-12-05T01:19:22Z",
+      "title": "OpenWorker：桌面 AI 助手与可复用的 SDK",
+      "summary": "同一个项目既提供桌面助手，也提供面向开发者的 Agent 运行组件。",
+      "tags": [
+        "桌面助手",
+        "Agent SDK"
+      ],
+      "paragraphs": [
+        "按项目说明，桌面应用可选本地模型或自行接入云模型，并由用户决定开放哪些集成、哪些操作要确认。应用目前标为公开测试版。"
+      ],
+      "externalLinks": [
+        {
+          "label": "GitHub Trending 日榜（滚动）",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ]
+    }
+  ]
+}
