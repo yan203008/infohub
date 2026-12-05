@@ -1,24 +1,112 @@
 {
   "date": "2026-12-04",
   "mode": "daily",
-  "checkedAt": "2026-12-04T01:06:18Z",
+  "checkedAt": "2026-12-05T01:19:58Z",
   "sources": {
     "follow-builders": {
       "status": "partial",
-      "note": "公开快照截至北京时间 12 月 3 日 14:41，尚未覆盖 12 月 4 日。"
+      "note": "公开快照截至北京时间 12 月 4 日 14:29；按原帖时间补录三条，未覆盖其后时段。"
     },
     "technical-x": {
       "status": "empty",
       "note": "技术动态 X 三日滚动榜成功返回空列表。"
     },
     "papers": {
-      "status": "unavailable",
-      "note": "查询时 Hugging Face 12 月 4 日日期榜尚未开放。12 月 3 日榜中选录的论文已按 arXiv 原始时间归入对应日期。"
+      "status": "ok",
+      "note": "补查 Hugging Face 12 月 4 日榜，按 arXiv v1 提交时间确认所选论文的北京时间归日。"
     },
     "github": {
       "status": "empty",
       "note": "北京时间 12 月 4 日 09:05 观察公开日榜。未发现未收录且符合日报范围的 AI 项目；未将旧项目再次列入。"
     }
   },
-  "items": []
+  "items": [
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · X",
+      "sourceUrl": "https://x.com/GoogleLabs/status/2128554301614420249",
+      "publishedAt": "2026-12-03T18:17:46Z",
+      "title": "Google Labs 测试游戏创作画布 Pillowfort",
+      "summary": "这项实验尝试把文字想法或草图变成可玩的 2D、3D 小游戏。",
+      "tags": [
+        "Google Labs",
+        "游戏创作"
+      ],
+      "paragraphs": [
+        "发布帖强调生成后仍可自行编辑，也可以基于已有游戏改出新版本。它仍是实验，官方写明仅向支持地区的 18 岁以上用户开放。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · X",
+      "sourceUrl": "https://x.com/petergyang/status/2128547882261532843",
+      "publishedAt": "2026-12-03T17:52:16Z",
+      "title": "当读者用 AI 看内容，创作者还可以提供什么？",
+      "summary": "Peter Yang 从自己的阅读习惯出发，讨论 AI 摘要对内容、订阅和广告的影响。",
+      "tags": [
+        "创作者",
+        "AI 阅读"
+      ],
+      "paragraphs": [
+        "他的判断是，读者越常让 Agent 代读，越难只靠信息提炼留住读者。能引出认同感的个人叙事、人与人的联系，也许比增加付费墙更值得试。这是作者观点，并非订阅趋势的实证结论。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · X",
+      "sourceUrl": "https://x.com/swyx/status/2128724609763877013",
+      "publishedAt": "2026-12-04T05:34:31Z",
+      "title": "团队成员都有 Slack Bot 后，怎么把讨论变成代码修改？",
+      "summary": "Swyx 发布访谈，展示两位同事的 Bot 如何梳理一次改动并提交 PR。",
+      "tags": [
+        "Agent 协作",
+        "软件开发"
+      ],
+      "paragraphs": [
+        "可以从 34:24 看协作片段，再回到 24:13 看他们如何从过去的会话整理出可复用的技能。这里是团队演示，不代表每次交接都能得到可合并的修改。"
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "sourceLabel": "Hugging Face Daily Papers · arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.06254",
+      "publishedAt": "2026-12-03T18:44:13Z",
+      "title": "评价改写是否易读，可以先比较读者更喜欢哪版",
+      "summary": "SIMPLE Score 从相对偏好学习，给文本简化结果打分并估计不确定性。",
+      "tags": [
+        "文本简化",
+        "评测"
+      ],
+      "paragraphs": [
+        "以往方法常直接预测阅读等级或绝对质量。作者转而学习对两种改写的偏好，不需要一份标准改写作参照，并报告与人类判断的吻合度在多套基准上有所改善。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 论文条目",
+          "url": "https://huggingface.co/papers/2612.06254"
+        }
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "sourceLabel": "Hugging Face Daily Papers · arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.06310",
+      "publishedAt": "2026-12-03T18:59:11Z",
+      "title": "视频编辑模型可以对原视频少做一些重复计算",
+      "summary": "论文把原视频和生成目标分开处理，尝试用更少的计算保留画面质量。",
+      "tags": [
+        "视频编辑",
+        "推理效率"
+      ],
+      "paragraphs": [
+        "作者观察到，输入原视频的特征跨帧和跨去噪步骤更容易重复，因此按两类特征分别复用计算。论文报告部分设置下可大幅降低浮点运算量；这不等于每台机器上的实际剪辑速度同幅提升。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 论文条目",
+          "url": "https://huggingface.co/papers/2612.06310"
+        }
+      ]
+    }
+  ]
 }
