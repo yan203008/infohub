@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-06",
+  "mode": "daily",
+  "checkedAt": "2026-12-06T01:36:32Z",
+  "sources": {
+    "follow-builders": {
+      "status": "partial",
+      "note": "公开快照截至北京时间 12 月 5 日 14:27，尚未覆盖 12 月 6 日。"
+    },
+    "technical-x": {
+      "status": "empty",
+      "note": "技术动态 X 三日滚动榜成功返回空列表。"
+    },
+    "papers": {
+      "status": "unavailable",
+      "note": "Hugging Face 日期参数返回尚未开放 12 月 6 日榜；过去 48 小时未核实到可新增的当日条目。"
+    },
+    "github": {
+      "status": "ok",
+      "note": "北京时间 12 月 6 日 09:36 观察公开日榜并与历史去重；上榜不等于首次发布。"
+    }
+  },
+  "items": [
+    {
+      "sourceKey": "github",
+      "sourceLabel": "GitHub Trending",
+      "sourceUrl": "https://github.com/figma/mcp-server-guide",
+      "publishedAt": "2026-12-06T01:36:32Z",
+      "title": "Figma MCP 指南：把设计上下文带进编码工具",
+      "summary": "官方指南说明如何让编码助手获取所选设计的布局、组件和样式。",
+      "tags": [
+        "Figma",
+        "设计交付"
+      ],
+      "paragraphs": [
+        "它还区分读取设计上下文和把内容写回画布。能否写回取决于使用的连接方式和文件的编辑权限。"
+      ],
+      "externalLinks": [
+        {
+          "label": "GitHub Trending 日榜（滚动）",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ]
+    },
+    {
+      "sourceKey": "github",
+      "sourceLabel": "GitHub Trending",
+      "sourceUrl": "https://github.com/ggml-org/llama.cpp",
+      "publishedAt": "2026-12-06T01:36:32Z",
+      "title": "llama.cpp：跨硬件运行大语言模型",
+      "summary": "这个 C/C++ 推理项目可以在本地运行兼容的语言模型。",
+      "tags": [
+        "本地推理",
+        "开源"
+      ],
+      "paragraphs": [
+        "项目支持量化模型和多种硬件后端；适合在不依赖托管服务的情况下比较模型的速度、内存和输出质量。"
+      ],
+      "externalLinks": [
+        {
+          "label": "GitHub Trending 日榜（滚动）",
+          "url": "https://github.com/trending?since=daily"
+        }
+      ]
+    }
+  ]
+}
