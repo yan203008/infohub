@@ -1,19 +1,19 @@
 {
   "date": "2026-12-05",
   "mode": "daily",
-  "checkedAt": "2026-12-05T01:19:58Z",
+  "checkedAt": "2026-12-06T01:36:32Z",
   "sources": {
     "follow-builders": {
       "status": "partial",
-      "note": "公开快照截至北京时间 12 月 4 日 14:29，尚未覆盖 12 月 5 日。"
+      "note": "公开快照更新至北京时间 12 月 5 日 14:27，按原帖时间补录四条；之后时段未覆盖。"
     },
     "technical-x": {
       "status": "empty",
       "note": "技术动态 X 三日滚动榜成功返回空列表。"
     },
     "papers": {
-      "status": "unavailable",
-      "note": "查询时 Hugging Face 尚未开放 12 月 5 日日期榜。已按论文原始时间补录可核实的 12 月 4 日条目。"
+      "status": "empty",
+      "note": "12 月 5 日日期查询返回空列表；未用 12 月 4 日榜的论文填充。"
     },
     "github": {
       "status": "ok",
@@ -61,6 +61,84 @@
           "label": "GitHub Trending 日榜（滚动）",
           "url": "https://github.com/trending?since=daily"
         }
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · X",
+      "sourceUrl": "https://x.com/swyx/status/2128964891298144590",
+      "publishedAt": "2026-12-04T21:29:18Z",
+      "title": "Latent Space 访谈 Ode：AI 模型之外的客户交付",
+      "summary": "新一期前置部署工程专题，讨论 AI 服务如何从试点走到客户真正使用。",
+      "tags": [
+        "AI 交付",
+        "前置部署工程"
+      ],
+      "paragraphs": [
+        "主持人和 Ode 的两位嘉宾谈服务团队如何介入客户工作，以及把模型接入现有流程为何仍需要工程与组织协调。原帖是节目发布说明。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Latent Space 节目页",
+          "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+        }
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · X",
+      "sourceUrl": "https://x.com/danshipper/status/2128905274945872095",
+      "publishedAt": "2026-12-04T17:32:25Z",
+      "title": "Jason Fried 谈 AI 编程下的产品取舍",
+      "summary": "Basecamp 联合创办人讨论原型变便宜后，小团队怎么保持产品一致。",
+      "tags": [
+        "软件团队",
+        "产品设计"
+      ],
+      "paragraphs": [
+        "Fried 以同时重做 HEY 的多个原生客户端为例，说明团队如何试更多想法，也谈到可运行的原型如何改变提案流程。制作周期是他在节目中给出的预期。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Every 访谈",
+          "url": "https://every.to/podcast/why-jason-fried-isn-t-buying-the-saaspocalypse"
+        }
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · X",
+      "sourceUrl": "https://x.com/GoogleLabs/status/2128937977393095009",
+      "publishedAt": "2026-12-04T19:42:22Z",
+      "title": "Google Labs 分享 Project Genie 的创作幕后",
+      "summary": "这次分享的是创作者如何参与世界模型的实际试用，不是产品首发。",
+      "tags": [
+        "世界模型",
+        "交互叙事"
+      ],
+      "paragraphs": [
+        "Google 以电影人 Anand Gandhi 参与制作的蚂蚁视角互动场景为例，展示同一工具如何让观众自主探索被生成的空间。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Google 产品介绍",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+        }
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · X",
+      "sourceUrl": "https://x.com/petergyang/status/2128900038587998660",
+      "publishedAt": "2026-12-04T17:11:36Z",
+      "title": "Peter Yang：为什么有些日常任务不适合丢给云端线程",
+      "summary": "作者对比写代码、操作登录态网站以及处理大体积视频素材时的体验。",
+      "tags": [
+        "云端 Agent",
+        "创作工作流"
+      ],
+      "paragraphs": [
+        "他认为主要摩擦来自需要反复登录，以及大量素材传到云端的成本。它是对自己工作方式的观察，不代表所有云端工具都缺少浏览器或文件访问能力。"
       ]
     }
   ]
