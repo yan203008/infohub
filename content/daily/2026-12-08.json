@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-08",
+  "checkedAt": "2026-12-08T01:37:26.517Z",
+  "mode": "daily",
+  "sources": {
+    "follow-builders": {
+      "status": "partial",
+      "note": "公开快照截至北京时间 12 月 7 日 14:39，尚未覆盖 12 月 8 日。"
+    },
+    "technical-x": {
+      "status": "empty",
+      "note": "公开技术动态 X 三日滚动榜成功返回空列表。"
+    },
+    "papers": {
+      "status": "unavailable",
+      "note": "检查时 Hugging Face 12 月 8 日日期榜尚未开放。"
+    },
+    "github": {
+      "status": "ok",
+      "note": "GitStock UTC 12 月 7 日快照实际抓取于北京时间 12 月 8 日 07:00，对照当前 GitHub 日榜并去重。"
+    }
+  },
+  "items": [
+    {
+      "sourceKey": "github",
+      "sourceLabel": "GitHub Trending · GitStock 存档",
+      "sourceUrl": "https://github.com/jesdga95/basalt",
+      "publishedAt": "2026-12-07T23:00:00Z",
+      "title": "Basalt：面向 NVIDIA Blackwell 的本地模型推理",
+      "summary": "这个推理项目面向 Blackwell GPU 和 DGX Spark，可把放不进显存的部分 MoE 权重放到系统内存。",
+      "tags": [
+        "本地推理",
+        "GPU"
+      ],
+      "paragraphs": [
+        "文档列出了支持的模型和操作系统。是否适用要先看硬件要求；这里记录的是上榜，并非新版本发布。"
+      ],
+      "externalLinks": [
+        {
+          "label": "GitStock 日榜（UTC 2026-12-07）",
+          "url": "https://gitstock.org/trending/2026-12-07"
+        }
+      ]
+    }
+  ]
+}
