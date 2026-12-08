@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-07",
+  "checkedAt": "2026-12-08T01:37:26.517Z",
+  "mode": "backfill",
+  "sources": {
+    "follow-builders": {
+      "status": "partial",
+      "note": "公开快照截至北京时间 12 月 7 日 14:39，收录部分时段可核实原帖。"
+    },
+    "technical-x": {
+      "status": "unavailable",
+      "note": "没有 12 月 7 日的独立历史快照；当前滚动榜为空，不据此推断昨天。"
+    },
+    "papers": {
+      "status": "empty",
+      "note": "已查 Hugging Face 12 月 7 日榜，未发现符合该北京自然日原始发表时间的新增论文，未将往日论文标成新稿。"
+    },
+    "github": {
+      "status": "ok",
+      "note": "GitStock UTC 12 月 6 日快照实际抓取于北京时间 12 月 7 日 07:00，按观测日期归档并去重。"
+    }
+  },
+  "items": [
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders",
+      "sourceUrl": "https://x.com/zarazhangrui/status/2129636669037199598",
+      "publishedAt": "2026-12-06T17:58:43Z",
+      "title": "Zara Zhang：视频 AI 也可以只改善光线和背景",
+      "summary": "她更想要改善真实拍摄的素材，而不是用生成内容取代自己。",
+      "tags": [
+        "视频创作",
+        "产品需求"
+      ],
+      "paragraphs": [
+        "她举了发型、光线和背景三个例子。这种需求与生成数字替身不同：出镜的人不变，工具只帮忙改善拍摄条件。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders",
+      "sourceUrl": "https://x.com/swyx/status/2129719320594812968",
+      "publishedAt": "2026-12-06T23:27:08Z",
+      "title": "Swyx：从单个模型转向 AI 系统工程",
+      "summary": "他的新演讲主张用系统工程的方式对待 AI 应用，而不是把新模型或单个技巧当成完整答案。",
+      "tags": [
+        "AI 工程",
+        "系统设计"
+      ],
+      "paragraphs": [
+        "他用机器学习工程的发展作对照。帖子介绍的是演讲主张，而不是一次模型或技术发布。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders",
+      "sourceUrl": "https://x.com/petergyang/status/2129742732054921540",
+      "publishedAt": "2026-12-07T01:00:10Z",
+      "title": "Peter Yang 访谈：怎么判断模型调用费花得值不值",
+      "summary": "Spawn 受访者称，团队会区分有产出和事后看不必要的模型开销。",
+      "tags": [
+        "AI 产品",
+        "成本"
+      ],
+      "paragraphs": [
+        "受访者也担心另一种成本：过早缩减模型调用，可能拖慢产品开发或错过试验机会。这是该团队的说法，不是经独立核实的成本数据。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders",
+      "sourceUrl": "https://x.com/levie/status/2129770794431746428",
+      "publishedAt": "2026-12-07T02:51:41Z",
+      "title": "Aaron Levie：企业部署 AI 不止是给员工一个聊天框",
+      "summary": "他认为，企业要让智能体承担真实业务工作，还得重做流程，并随着技术进步回头重测以前失败的方案。",
+      "tags": [
+        "企业 AI",
+        "交付"
+      ],
+      "paragraphs": [
+        "他把个人用工具提高效率和企业改变工作如何交付区分开来，认为后者给实施团队留下了更大的发挥空间。"
+      ]
+    },
+    {
+      "sourceKey": "github",
+      "sourceLabel": "GitHub Trending · GitStock 存档",
+      "sourceUrl": "https://github.com/RinDig/icm-architect",
+      "publishedAt": "2026-12-06T23:00:00Z",
+      "title": "icm-architect：把一套工作流程拆成智能体可用的目录",
+      "summary": "项目用普通文件夹和 Markdown，把流程阶段、检查点和每次运行的资料分开。",
+      "tags": [
+        "智能体",
+        "工作流"
+      ],
+      "paragraphs": [
+        "适合观察一个不靠专有平台的工作区设计：说明、模板和单次任务材料各放在明确的位置。上榜是快照观测，不代表项目当天发布。"
+      ],
+      "externalLinks": [
+        {
+          "label": "GitStock 日榜（UTC 2026-12-06）",
+          "url": "https://gitstock.org/trending/2026-12-06"
+        }
+      ]
+    },
+    {
+      "sourceKey": "github",
+      "sourceLabel": "GitHub Trending · GitStock 存档",
+      "sourceUrl": "https://github.com/Infisical/infisical",
+      "publishedAt": "2026-12-06T23:00:00Z",
+      "title": "Infisical：集中管理应用凭据和证书",
+      "summary": "这个开源项目将不同环境的应用密钥、证书和访问管理集中到同一个平台。",
+      "tags": [
+        "凭据管理",
+        "开源"
+      ],
+      "paragraphs": [
+        "项目文档列出版本管理、轮换和同步功能，针对的是团队在开发、测试和生产环境重复管理配置的问题。上榜是快照观测。"
+      ],
+      "externalLinks": [
+        {
+          "label": "GitStock 日榜（UTC 2026-12-06）",
+          "url": "https://gitstock.org/trending/2026-12-06"
+        }
+      ]
+    }
+  ]
+}
