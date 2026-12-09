@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "checkedAt": "2026-12-08T01:37:26.517Z",
+  "checkedAt": "2026-12-09T01:12:22.824Z",
   "mode": "backfill",
   "sources": {
     "follow-builders": {
@@ -12,8 +12,8 @@
       "note": "没有 12 月 7 日的独立历史快照；当前滚动榜为空，不据此推断昨天。"
     },
     "papers": {
-      "status": "empty",
-      "note": "已查 Hugging Face 12 月 7 日榜，未发现符合该北京自然日原始发表时间的新增论文，未将往日论文标成新稿。"
+      "status": "ok",
+      "note": "从 Hugging Face 12 月 8 日榜补录，按 arXiv v1 的原始时间换算北京自然日。"
     },
     "github": {
       "status": "ok",
@@ -120,6 +120,48 @@
         {
           "label": "GitStock 日榜（UTC 2026-12-06）",
           "url": "https://gitstock.org/trending/2026-12-06"
+        }
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceUrl": "https://arxiv.org/abs/2612.10884",
+      "publishedAt": "2026-12-07T11:44:52Z",
+      "title": "DejaVuBench：智能体记住经验，不一定做得更好",
+      "summary": "在这项覆盖六类长流程任务的评测中，外部记忆减少了探索成本，却没有稳定提高成功率。",
+      "tags": [
+        "智能体评测",
+        "记忆"
+      ],
+      "paragraphs": [
+        "论文比较了连续处理相关任务和重试同一任务两种情况。作者发现，即便给智能体保留上次经验，结果也不一定胜过独立重试。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 12 月 8 日榜",
+          "url": "https://huggingface.co/papers/date/2026-12-08"
+        }
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceUrl": "https://arxiv.org/abs/2612.11037",
+      "publishedAt": "2026-12-07T13:18:14Z",
+      "title": "PaperAvocado：把方法描述变成可编辑的 SVG 图",
+      "summary": "研究面向论文流程图和模型结构图，生成的是可以继续调整的矢量图。",
+      "tags": [
+        "视觉设计",
+        "SVG"
+      ],
+      "paragraphs": [
+        "项目将模块按容器和连接点组织，再生成图形。作者用图形布局和连接关系等指标评测，针对的是元素重叠、箭头断开这一类问题。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 12 月 8 日榜",
+          "url": "https://huggingface.co/papers/date/2026-12-08"
         }
       ]
     }
