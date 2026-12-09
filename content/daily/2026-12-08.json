@@ -1,19 +1,19 @@
 {
   "date": "2026-12-08",
-  "checkedAt": "2026-12-08T01:37:26.517Z",
+  "checkedAt": "2026-12-09T01:12:22.824Z",
   "mode": "daily",
   "sources": {
     "follow-builders": {
       "status": "partial",
-      "note": "公开快照截至北京时间 12 月 7 日 14:39，尚未覆盖 12 月 8 日。"
+      "note": "公开快照截至北京时间 12 月 8 日 14:29，补录当日可核实原帖，不视为全天覆盖。"
     },
     "technical-x": {
       "status": "empty",
       "note": "公开技术动态 X 三日滚动榜成功返回空列表。"
     },
     "papers": {
-      "status": "unavailable",
-      "note": "检查时 Hugging Face 12 月 8 日日期榜尚未开放。"
+      "status": "ok",
+      "note": "从 Hugging Face 12 月 8 日榜补录，按 arXiv v1 的原始时间换算北京自然日。"
     },
     "github": {
       "status": "ok",
@@ -39,6 +39,78 @@
         {
           "label": "GitStock 日榜（UTC 2026-12-07）",
           "url": "https://gitstock.org/trending/2026-12-07"
+        }
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders",
+      "sourceUrl": "https://x.com/GoogleLabs/status/2129999575306187070",
+      "publishedAt": "2026-12-07T18:00:46Z",
+      "title": "Google Labs 为 Pomelli 增加三种宣传视频格式",
+      "summary": "官方公布了多场景宣传片、精彩片段合集和上手演示三类格式。",
+      "tags": [
+        "视频创作",
+        "小商家"
+      ],
+      "paragraphs": [
+        "工具面向已有照片或短视频素材、却缺时间剪辑的小商家。这次更新的重点是把素材组织成不同用途的视频，而不是要求用户重拍。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders",
+      "sourceUrl": "https://x.com/levie/status/2130181274728046692",
+      "publishedAt": "2026-12-08T06:02:47Z",
+      "title": "Aaron Levie：企业智能体的效果取决于能否拿到可用信息",
+      "summary": "他认为，智能体能不能做事，和企业资料是否齐备、及时、有权限访问直接相关。",
+      "tags": [
+        "知识管理",
+        "企业 AI"
+      ],
+      "paragraphs": [
+        "帖子把智能体落地和知识管理联系起来：现有资料一旦过时，影响的不只是员工查资料的速度，也影响智能体能否基于正确的信息继续工作。"
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceUrl": "https://arxiv.org/abs/2612.11533",
+      "publishedAt": "2026-12-07T17:23:36Z",
+      "title": "LoopMax：给循环 Transformer 缩短解码时间",
+      "summary": "论文针对多次重复执行同一组网络层的模型，用浅层先提出候选，再集中验证。",
+      "tags": [
+        "模型推理",
+        "效率"
+      ],
+      "paragraphs": [
+        "作者在三个循环模型、七个基准上报告平均解码加速；这个结果针对所测架构，不能直接套到所有语言模型。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 12 月 8 日榜",
+          "url": "https://huggingface.co/papers/date/2026-12-08"
+        }
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceUrl": "https://arxiv.org/abs/2612.11620",
+      "publishedAt": "2026-12-07T18:22:13Z",
+      "title": "CalKV：压缩后的长上下文缓存究竟丢了什么",
+      "summary": "论文比较几种用小模型补偿缓存损失的方法，发现主要改善来自校准后的系统性偏移。",
+      "tags": [
+        "长上下文",
+        "缓存压缩"
+      ],
+      "paragraphs": [
+        "在论文所测模型里，用另一份文档的统计量仍能保留大部分收益；这说明补偿效果不全来自找回被丢弃的原文信息。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 12 月 8 日榜",
+          "url": "https://huggingface.co/papers/date/2026-12-08"
         }
       ]
     }
