@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-09",
+  "checkedAt": "2026-12-09T01:12:22.824Z",
+  "mode": "daily",
+  "sources": {
+    "follow-builders": {
+      "status": "partial",
+      "note": "公开快照截至北京时间 12 月 8 日 14:29，尚未覆盖 12 月 9 日。"
+    },
+    "technical-x": {
+      "status": "empty",
+      "note": "公开技术动态 X 三日滚动榜成功返回空列表。"
+    },
+    "papers": {
+      "status": "unavailable",
+      "note": "检查时 Hugging Face 12 月 9 日日期榜尚未开放，未把往日论文归为当日。"
+    },
+    "github": {
+      "status": "ok",
+      "note": "GitStock UTC 12 月 8 日快照实际抓取于北京时间 12 月 9 日 07:00，已对照当前 GitHub 日榜并去重。"
+    }
+  },
+  "items": [
+    {
+      "sourceKey": "github",
+      "sourceLabel": "GitHub Trending · GitStock 存档",
+      "sourceUrl": "https://github.com/prettier/prettier",
+      "publishedAt": "2026-12-08T23:00:00Z",
+      "title": "Prettier：让团队使用统一的代码格式",
+      "summary": "这个格式化工具按统一规则重排代码，支持 JS、TS、CSS、Markdown 等格式。",
+      "tags": [
+        "开发工具",
+        "开源"
+      ],
+      "paragraphs": [
+        "它处理的是格式，不是代码逻辑。一套配置可以减少审查时反复讨论缩进和换行。这是榜单观测，不是版本发布。"
+      ],
+      "externalLinks": [
+        {
+          "label": "GitStock 12 月 8 日榜（UTC）",
+          "url": "https://gitstock.org/trending/2026-12-08"
+        }
+      ]
+    },
+    {
+      "sourceKey": "github",
+      "sourceLabel": "GitHub Trending · GitStock 存档",
+      "sourceUrl": "https://github.com/grafana/loki",
+      "publishedAt": "2026-12-08T23:00:00Z",
+      "title": "Grafana Loki：按标签组织和查询应用日志",
+      "summary": "Loki 是一个集中日志系统，可配合 Grafana 按应用或环境标签查找对应日志。",
+      "tags": [
+        "可观测性",
+        "开源"
+      ],
+      "paragraphs": [
+        "它主要索引日志标签而不是每条日志的正文。这对需要集中看多个服务日志的团队有用，也意味着标签的设计会影响检索体验。"
+      ],
+      "externalLinks": [
+        {
+          "label": "GitStock 12 月 8 日榜（UTC）",
+          "url": "https://gitstock.org/trending/2026-12-08"
+        }
+      ]
+    }
+  ]
+}
