@@ -1,19 +1,19 @@
 {
   "date": "2026-12-08",
-  "checkedAt": "2026-12-09T03:03:25.505Z",
+  "checkedAt": "2026-12-10T01:23:03.051Z",
   "mode": "daily",
   "sources": {
     "follow-builders": {
       "status": "partial",
-      "note": "从 Follow Builders 公开历史快照核对链接和时间后补录 20 条，按原帖北京时间归档。快照有滚动窗口和历史覆盖缺口，不代表站外全天所有帖。"
+      "note": "合并相邻公开快照，补录 6 条。最近快照截至北京时间 12 月 9 日 14:36，滚动窗口不代表全天。"
     },
     "technical-x": {
       "status": "empty",
-      "note": "公开技术动态 X 三日滚动榜成功返回空列表。"
+      "note": "12 月 10 日复查公开三日滚动榜，接口返回 0 条；不表示平台当日无发帖。"
     },
     "papers": {
       "status": "ok",
-      "note": "从 Hugging Face 12 月 8 日榜补录，按 arXiv v1 的原始时间换算北京自然日。"
+      "note": "补录 Hugging Face 12 月 9 日榜论文；已核对 arXiv v1 原始时间并换算为北京时间。"
     },
     "github": {
       "status": "ok",
@@ -392,6 +392,130 @@
       ],
       "paragraphs": [
         "据公开快照整理。引用、图片和线程上下文未完整保存的部分不作推断。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/thsottiaux/status/2130209164953841732",
+      "publishedAt": "2026-12-08T07:53:36.000Z",
+      "title": "Thibault Sottiaux：转述有人对某件事的评价并表示赞同",
+      "summary": "转述有人对某件事的评价并表示赞同；快照未保留所指。",
+      "tags": [
+        "公开快照"
+      ],
+      "paragraphs": [
+        "据公开快照整理，未恢复的附件或引用上下文不作推断。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/amasad/status/2130330124990222784",
+      "publishedAt": "2026-12-08T15:54:16.000Z",
+      "title": "Amjad Masad：转引一段关于高德纳收到越来越多勘误邮件的报道，提到其每处错误奖励 2.56 美",
+      "summary": "转引一段关于高德纳收到越来越多勘误邮件的报道，提到其每处错误奖励 2.56 美元的传统。",
+      "tags": [
+        "X 原帖"
+      ],
+      "paragraphs": [
+        "按原帖时间换算为北京时间归档。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/zarazhangrui/status/2130206147068223843",
+      "publishedAt": "2026-12-08T07:41:37.000Z",
+      "title": "Zara Zhang：向想摆脱 AI 生成作品套路感的人推荐内容",
+      "summary": "向想摆脱 AI 生成作品套路感的人推荐内容；快照未保存完整材料。",
+      "tags": [
+        "公开快照"
+      ],
+      "paragraphs": [
+        "据公开快照整理，未恢复的附件或引用上下文不作推断。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/danshipper/status/2130285814655660172",
+      "publishedAt": "2026-12-08T12:58:11.000Z",
+      "title": "Dan Shipper：称类似案例很多",
+      "summary": "称类似案例很多；快照没有保留讨论对象。",
+      "tags": [
+        "公开快照"
+      ],
+      "paragraphs": [
+        "据公开快照整理，未恢复的附件或引用上下文不作推断。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/claudeai/status/2130290330486337765",
+      "publishedAt": "2026-12-08T13:16:08.000Z",
+      "title": "Claude：介绍 Claude 内 QuickBooks 可连接账务与电商收款数据",
+      "summary": "介绍 Claude 内 QuickBooks 可连接账务与电商收款数据；原帖指向设置指引。",
+      "tags": [
+        "X 原帖"
+      ],
+      "paragraphs": [
+        "按原帖时间换算为北京时间归档。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/claudeai/status/2130290328305565878",
+      "publishedAt": "2026-12-08T13:16:07.000Z",
+      "title": "Claude：介绍 Claude 内 QuickBooks 的交易分类、对账和账单管理，变更",
+      "summary": "介绍 Claude 内 QuickBooks 的交易分类、对账和账单管理，变更保存前由用户确认；原帖称面向美国各套餐。",
+      "tags": [
+        "X 原帖"
+      ],
+      "paragraphs": [
+        "按原帖时间换算为北京时间归档。"
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceUrl": "https://arxiv.org/abs/2612.12517",
+      "publishedAt": "2026-12-08T05:43:01Z",
+      "title": "Speak Early, Commit Late：语音助手先回应，再给结论",
+      "summary": "把即时接话与后台推理分开：语音助手可以先开始回应，等推理有依据再报答案或数字。",
+      "tags": [
+        "热门论文"
+      ],
+      "paragraphs": [
+        "论文讨论的是全双工语音模型怎样平衡应答延迟与过早下结论。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 12 月 9 日榜",
+          "url": "https://huggingface.co/papers/date/2026-12-09"
+        }
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceUrl": "https://arxiv.org/abs/2612.11712",
+      "publishedAt": "2026-12-07T18:59:32Z",
+      "title": "Code Any Shape：从一张图生成可编辑的 3D 程序",
+      "summary": "模型尝试一次生成用参数化操作描述的形状代码，而不是只输出难以编辑的网格。",
+      "tags": [
+        "热门论文"
+      ],
+      "paragraphs": [
+        "作者同时提出通用几何语言 GeoFunc 和用于训练与评估的数据。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 12 月 9 日榜",
+          "url": "https://huggingface.co/papers/date/2026-12-09"
+        }
       ]
     }
   ]
