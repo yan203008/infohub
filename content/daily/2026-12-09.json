@@ -1,19 +1,19 @@
 {
   "date": "2026-12-09",
-  "checkedAt": "2026-12-10T01:23:03.051Z",
+  "checkedAt": "2026-12-11T01:04:58.933Z",
   "mode": "daily",
   "sources": {
     "follow-builders": {
       "status": "partial",
-      "note": "合并相邻公开快照，补录 21 条。最近快照截至北京时间 12 月 9 日 14:36，滚动窗口不代表全天。"
+      "note": "合并相邻快照后补录 6 条；最新公开快照截至北京时间 12 月 10 日 14:36，滚动快照不等于全天。"
     },
     "technical-x": {
       "status": "empty",
-      "note": "12 月 10 日复查公开三日滚动榜，接口返回 0 条；不表示平台当日无发帖。"
+      "note": "12 月 11 日复查公开三日滚动榜，成功返回 0 条；不表示当天没人发帖。"
     },
     "papers": {
       "status": "ok",
-      "note": "补录 Hugging Face 12 月 9 日榜论文；已核对 arXiv v1 原始时间并换算为北京时间。"
+      "note": "补录 Hugging Face 12 月 10 日榜；已核对 arXiv v1 时间并换算北京时间。"
     },
     "github": {
       "status": "ok",
@@ -394,6 +394,130 @@
         {
           "label": "Hugging Face 12 月 9 日榜",
           "url": "https://huggingface.co/papers/date/2026-12-09"
+        }
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/swyx/status/2130672517320949942",
+      "publishedAt": "2026-12-09T14:34:48.000Z",
+      "title": "Swyx：从 Vision Banana 的例子谈视觉感知，认为同一画面有时可以有",
+      "summary": "从 Vision Banana 的例子谈视觉感知，认为同一画面有时可以有不止一种合理解读。",
+      "tags": [
+        "公开快照"
+      ],
+      "paragraphs": [
+        "据公开快照整理。未恢复的引用或附件不作推断。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/swyx/status/2130668728190894114",
+      "publishedAt": "2026-12-09T14:19:45.000Z",
+      "title": "Swyx：称赞一个榜单的做法，但觉得自己的节目既然面向工程师，表现本可以更好",
+      "summary": "称赞一个榜单的做法，但觉得自己的节目既然面向工程师，表现本可以更好。",
+      "tags": [
+        "公开快照"
+      ],
+      "paragraphs": [
+        "据公开快照整理。未恢复的引用或附件不作推断。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/swyx/status/2130639720166404205",
+      "publishedAt": "2026-12-09T12:24:29.000Z",
+      "title": "Swyx：称 Apple Podcasts 近期调整榜单，更看重收听行为和完播",
+      "summary": "称 Apple Podcasts 近期调整榜单，更看重收听行为和完播；即便自己的排名下降，他也认可这次变化。",
+      "tags": [
+        "公开快照"
+      ],
+      "paragraphs": [
+        "据公开快照整理。未恢复的引用或附件不作推断。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/thenanyu/status/2130568202547839252",
+      "publishedAt": "2026-12-09T07:40:18.000Z",
+      "title": "Nan Yu：以一句自嘲回应讨论",
+      "summary": "以一句自嘲回应讨论；快照没有保留来龙去脉。",
+      "tags": [
+        "公开快照"
+      ],
+      "paragraphs": [
+        "据公开快照整理。未恢复的引用或附件不作推断。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/ryolu_/status/2130575864945602692",
+      "publishedAt": "2026-12-09T08:10:45.000Z",
+      "title": "Ryo Lu：回顾自己曾用 Cursor 和 Claude 给 Notion 做自定义",
+      "summary": "回顾自己曾用 Cursor 和 Claude 给 Notion 做自定义视图原型，并称这种能力如今出现在 Notion 中。",
+      "tags": [
+        "公开快照"
+      ],
+      "paragraphs": [
+        "据公开快照整理。未恢复的引用或附件不作推断。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/nikunj/status/2130565589131477298",
+      "publishedAt": "2026-12-09T07:29:55.000Z",
+      "title": "Nikunj Kothari：分享写文章结尾的办法",
+      "summary": "分享写文章结尾的办法：让 AI 模拟朗读，标出读起来不顺的句子，而不是只看字面是否通顺。",
+      "tags": [
+        "X 原帖"
+      ],
+      "paragraphs": [
+        "按原帖发布时间换算为北京时间归档。"
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceUrl": "https://arxiv.org/abs/2612.13254",
+      "publishedAt": "2026-12-08T14:17:54Z",
+      "title": "Spec2Repo：只给行为规格，评估智能体能否从零写软件",
+      "summary": "不告诉智能体模块怎么分或函数怎么命名，让它根据规格自行设计，再以单元测试验证行为。",
+      "tags": [
+        "热门论文"
+      ],
+      "paragraphs": [
+        "重点是把设计决定留给智能体，而不是要求它照着参考实现复写。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 12 月 10 日榜",
+          "url": "https://huggingface.co/papers/date/2026-12-10"
+        }
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceUrl": "https://arxiv.org/abs/2612.15097",
+      "publishedAt": "2026-12-09T14:53:42Z",
+      "title": "WeMM-Embedding-Omni：用向量同时表示文字、音频和画面",
+      "summary": "提出可处理文本、图像、视觉文档、音频及视频的多模态嵌入模型系列，也支持混合输入。",
+      "tags": [
+        "热门论文"
+      ],
+      "paragraphs": [
+        "面向需要把多种媒介放在同一检索空间里的任务，作者还提供多种模型与输出向量尺寸。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 12 月 10 日榜",
+          "url": "https://huggingface.co/papers/date/2026-12-10"
         }
       ]
     }
