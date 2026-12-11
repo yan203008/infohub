@@ -831,10 +831,9 @@ function isCuratedItem(item: Item) {
 }
 
 export function InfoHubApp({ user }: { user: ChatGPTUser | null }) {
-  const initialDailyDates = useMemo(() => getAvailableDailyDates(fallbackItems), []);
   const [tab, setTab] = useState<Tab>("daily");
   const [libraryView, setLibraryView] = useState<LibraryView>("content");
-  const [selectedDate, setSelectedDate] = useState(initialDailyDates[0] ?? "2026-07-29");
+  const [explicitDailyDate, setExplicitDailyDate] = useState<string | null>(null);
   const [activeHomeSection, setActiveHomeSection] = useState<HomeSectionId | null>(null);
   const [activeItem, setActiveItem] = useState<Item | null>(null);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -909,6 +908,8 @@ export function InfoHubApp({ user }: { user: ChatGPTUser | null }) {
     );
   }, [publicItems, savedSnapshots]);
   const availableDailyDates = useMemo(() => getAvailableDailyDates(publicItems), [publicItems]);
+  // Follow the newest loaded edition unless the reader explicitly selects an older date.
+  const selectedDate = explicitDailyDate ?? availableDailyDates[0] ?? "2026-07-29";
   const recentDates = availableDailyDates.slice(0, 7);
   const latestDailyDate = publicItems
     .filter((item) => !isCuratedItem(item) && item.inRecentWindow !== false)
@@ -1833,7 +1834,7 @@ export function InfoHubApp({ user }: { user: ChatGPTUser | null }) {
               <button
                 key={date}
                 className={selectedDate === date ? "active" : ""}
-                onClick={() => { setSelectedDate(date); setActiveHomeSection(null); setTab("daily"); }}
+                onClick={() => { setExplicitDailyDate(index === 0 ? null : date); setActiveHomeSection(null); setTab("daily"); }}
               >
                 <span>{index === 0 ? "最新" : index === 1 ? "昨天" : displayDay(date, true)}</span>
                 <small>{publicItems.filter((item) => item.digestDate === date && item.section && !isCuratedItem(item) && item.inRecentWindow !== false).length}</small>
@@ -1841,7 +1842,7 @@ export function InfoHubApp({ user }: { user: ChatGPTUser | null }) {
             ))}
             <label className="sidebar-more">
               <span>历史日报</span>
-              <select value={selectedDate} onChange={(event) => { setSelectedDate(event.target.value); setActiveHomeSection(null); setTab("daily"); }}>
+              <select value={selectedDate} onChange={(event) => { setExplicitDailyDate(event.target.value === availableDailyDates[0] ? null : event.target.value); setActiveHomeSection(null); setTab("daily"); }}>
                 {availableDailyDates.map((date) => <option key={date} value={date}>{displayDay(date)}</option>)}
               </select>
             </label>
@@ -1909,7 +1910,7 @@ export function InfoHubApp({ user }: { user: ChatGPTUser | null }) {
                   <button
                     key={date}
                     className={selectedDate === date ? "active" : ""}
-                    onClick={() => { setSelectedDate(date); setActiveHomeSection(null); }}
+                    onClick={() => { setExplicitDailyDate(index === 0 ? null : date); setActiveHomeSection(null); }}
                   >
                     <small>{index === 0 ? "最新" : index === 1 ? "昨天" : new Intl.DateTimeFormat("zh-CN", { weekday: "short" }).format(new Date(`${date}T12:00:00`))}</small>
                     <strong>{displayDay(date, true)}</strong>
@@ -1919,7 +1920,7 @@ export function InfoHubApp({ user }: { user: ChatGPTUser | null }) {
               <label className="date-picker-button">
                 <CalendarDays size={18} />
                 <span>历史日报</span>
-                <select value={selectedDate} onChange={(event) => { setSelectedDate(event.target.value); setActiveHomeSection(null); }}>
+                <select value={selectedDate} onChange={(event) => { setExplicitDailyDate(event.target.value === availableDailyDates[0] ? null : event.target.value); setActiveHomeSection(null); }}>
                   {availableDailyDates.map((date) => <option key={date} value={date}>{displayDay(date)}</option>)}
                 </select>
               </label>
