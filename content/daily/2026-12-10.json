@@ -1,19 +1,19 @@
 {
   "date": "2026-12-10",
-  "checkedAt": "2026-12-11T01:04:58.933Z",
+  "checkedAt": "2026-12-12T01:40:21.496Z",
   "mode": "daily",
   "sources": {
     "follow-builders": {
       "status": "partial",
-      "note": "合并相邻快照后补录 24 条；最新公开快照截至北京时间 12 月 10 日 14:36，滚动快照不等于全天。"
+      "note": "合并相邻公开快照后补录 2 条；最新快照截至北京时间 12 月 11 日 14:35，不代表全天。"
     },
     "technical-x": {
       "status": "empty",
-      "note": "12 月 11 日复查公开三日滚动榜，成功返回 0 条；不表示当天没人发帖。"
+      "note": "12 月 12 日复查三日滚动榜，接口成功返回 0 条，不表示无人发帖。"
     },
     "papers": {
       "status": "ok",
-      "note": "补录 Hugging Face 12 月 10 日榜；已核对 arXiv v1 时间并换算北京时间。"
+      "note": "补录 Hugging Face 12 月 11 日榜，日期以 arXiv v1 原始时间换算为北京时间。"
     },
     "github": {
       "status": "ok",
@@ -434,6 +434,74 @@
         {
           "label": "Hugging Face 12 月 10 日榜",
           "url": "https://huggingface.co/papers/date/2026-12-10"
+        }
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/rauchg/status/2131026567585521758",
+      "publishedAt": "2026-12-10T14:01:40.000Z",
+      "title": "Guillermo Rauch：想象未来回看 AI 普及前的开发，会对许多工作当时靠手工完成感到惊讶",
+      "summary": "想象未来回看 AI 普及前的开发，会对许多工作当时靠手工完成感到惊讶。",
+      "tags": [
+        "X 原帖"
+      ],
+      "paragraphs": [
+        "按原帖发布时间换算北京时间归档。"
+      ]
+    },
+    {
+      "sourceKey": "follow-builders",
+      "sourceLabel": "Follow Builders · 公开快照",
+      "sourceUrl": "https://x.com/levie/status/2130921538115469704",
+      "publishedAt": "2026-12-10T07:04:19.000Z",
+      "title": "Aaron Levie：认为能把前沿 AI 能力接到企业实际工作中的人很有价值，既要跟上技术变化，也要",
+      "summary": "认为能把前沿 AI 能力接到企业实际工作中的人很有价值，既要跟上技术变化，也要适应流程改造。",
+      "tags": [
+        "公开快照"
+      ],
+      "paragraphs": [
+        "据公开快照整理；未恢复的引用或附件不作推断。"
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceUrl": "https://arxiv.org/abs/2612.16918",
+      "publishedAt": "2026-12-10T15:22:19Z",
+      "title": "MiDiVLA：尝试从公开视频学习动作表示",
+      "summary": "研究用无动作标签的公开视频学习跨尺度的动作表示，探索减少对人工遥操作数据的依赖。",
+      "tags": [
+        "热门论文"
+      ],
+      "paragraphs": [
+        "论文讨论的是预训练表示；不等于机器人只看视频就能可靠执行现实任务。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 12 月 11 日榜",
+          "url": "https://huggingface.co/papers/date/2026-12-11"
+        }
+      ]
+    },
+    {
+      "sourceKey": "papers",
+      "sourceLabel": "Hugging Face Daily Papers",
+      "sourceUrl": "https://arxiv.org/abs/2612.16321",
+      "publishedAt": "2026-12-10T08:14:58Z",
+      "title": "JoyAI-Retail-VL：面向电商的多模态模型",
+      "summary": "提出针对零售场景的模型系列，覆盖视觉搜索、购物辅助和质检等任务。",
+      "tags": [
+        "热门论文"
+      ],
+      "paragraphs": [
+        "研究关注在场景能力、推理成本和延迟之间取舍。"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hugging Face 12 月 11 日榜",
+          "url": "https://huggingface.co/papers/date/2026-12-11"
         }
       ]
     }
